@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "votedev"
+version = "0.1.0"
+description = "Open source code base for Vote.dev"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [
+    {name = "James A. Rolfsen"}
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+keywords = ["vote", "voting", "election"]
+
+[project.urls]
+Homepage = "https://github.com/jrolf/votedev"
+Repository = "https://github.com/jrolf/votedev"
+Issues = "https://github.com/jrolf/votedev/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
